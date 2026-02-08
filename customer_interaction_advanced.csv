@@ -1,0 +1,501 @@
+CustomerID,Channel,Last_Interaction_Days,Website_Visits,Email_Opens,Email_Clicks,Ad_Clicks,Ad_Spend,Spend_Bucket,Converted
+1,Social Media,62,35,26,11,7,152,Low Spend,0
+2,Search Ads,84,28,25,11,5,147,High Spend,0
+3,Mobile,89,37,4,13,7,180,High Spend,0
+4,Search Ads,86,32,28,3,17,153,Very High Spend,0
+5,Search Ads,13,36,4,11,2,174,Very High Spend,0
+6,Web,59,26,10,7,11,158,Very High Spend,0
+7,Mobile,19,32,27,1,2,124,Low Spend,0
+8,Mobile,49,3,5,0,5,132,Low Spend,1
+9,Mobile,12,21,6,2,1,146,Very High Spend,1
+10,Search Ads,61,1,23,8,11,61,Medium Spend,0
+11,Social Media,19,9,13,3,1,169,High Spend,0
+12,Mobile,76,4,23,9,5,62,High Spend,1
+13,Search Ads,9,9,10,4,16,25,Low Spend,1
+14,Web,71,32,29,1,2,86,High Spend,1
+15,Social Media,28,37,12,3,1,73,Medium Spend,0
+16,Web,78,12,1,1,19,135,High Spend,0
+17,Social Media,52,30,24,14,7,91,Low Spend,0
+18,Search Ads,83,46,6,1,11,169,Low Spend,0
+19,Email,16,35,19,3,3,53,Medium Spend,1
+20,Social Media,69,44,3,5,4,151,Medium Spend,1
+21,Web,12,23,26,6,12,119,High Spend,0
+22,Search Ads,25,14,7,9,14,93,High Spend,1
+23,Social Media,52,28,19,2,15,89,Low Spend,0
+24,Email,85,7,28,2,9,132,Medium Spend,0
+25,Email,53,4,21,9,15,144,Medium Spend,0
+26,Mobile,23,28,20,5,11,193,Medium Spend,1
+27,Mobile,16,46,18,12,16,173,High Spend,0
+28,Web,57,3,12,11,15,165,Medium Spend,1
+29,Social Media,39,11,13,2,11,182,Low Spend,1
+30,Social Media,53,44,9,12,7,121,Low Spend,0
+31,Mobile,42,1,10,1,19,131,High Spend,0
+32,Social Media,58,26,1,7,2,75,Very High Spend,1
+33,Social Media,39,30,24,4,15,90,High Spend,0
+34,Email,14,35,25,14,12,37,Very High Spend,1
+35,Mobile,5,35,8,0,18,85,Medium Spend,1
+36,Search Ads,35,25,16,2,7,156,High Spend,0
+37,Mobile,87,42,25,9,4,65,Low Spend,0
+38,Search Ads,75,26,2,7,19,65,Medium Spend,1
+39,Email,18,4,23,3,7,102,Low Spend,0
+40,Web,76,19,5,13,11,32,Medium Spend,0
+41,Social Media,9,10,4,6,0,190,High Spend,0
+42,Email,74,9,4,9,19,47,Very High Spend,0
+43,Social Media,58,39,21,11,5,173,Medium Spend,1
+44,Web,17,37,14,13,17,171,Very High Spend,1
+45,Web,7,5,22,13,7,90,Medium Spend,0
+46,Email,46,7,16,1,6,181,Low Spend,0
+47,Web,13,22,8,6,0,21,Low Spend,0
+48,Search Ads,40,46,2,4,15,102,Medium Spend,1
+49,Web,42,25,19,4,11,102,Very High Spend,0
+50,Social Media,9,45,25,5,5,69,High Spend,0
+51,Social Media,50,42,16,12,19,78,High Spend,0
+52,Social Media,27,11,28,8,1,89,Low Spend,0
+53,Social Media,66,25,26,13,13,9,High Spend,1
+54,Search Ads,5,12,9,5,3,6,Low Spend,0
+55,Mobile,29,39,2,11,0,26,High Spend,0
+56,Email,37,17,17,12,17,116,Medium Spend,0
+57,Social Media,38,24,17,14,12,61,Low Spend,1
+58,Web,83,32,29,13,1,70,Low Spend,0
+59,Social Media,8,46,16,7,8,78,Medium Spend,0
+60,Web,65,39,23,6,1,102,Low Spend,0
+61,Web,86,42,2,8,8,148,High Spend,1
+62,Social Media,17,11,2,3,0,116,High Spend,0
+63,Search Ads,71,43,5,1,10,183,Low Spend,0
+64,Web,89,35,12,6,2,129,High Spend,0
+65,Web,45,47,23,5,19,171,Very High Spend,1
+66,Social Media,4,3,28,0,3,90,Low Spend,0
+67,Web,36,4,14,10,17,80,Medium Spend,1
+68,Web,70,36,24,8,5,92,Very High Spend,0
+69,Social Media,31,7,8,8,2,172,Low Spend,0
+70,Social Media,19,41,3,11,10,42,Medium Spend,0
+71,Email,61,48,13,1,14,192,High Spend,1
+72,Search Ads,54,27,4,2,4,63,Medium Spend,0
+73,Search Ads,39,30,1,4,19,142,Very High Spend,1
+74,Web,74,8,10,4,9,103,High Spend,1
+75,Search Ads,19,28,8,14,11,196,Low Spend,0
+76,Web,39,13,23,0,14,67,High Spend,1
+77,Email,67,39,2,7,16,53,Low Spend,1
+78,Social Media,45,40,26,11,9,196,Low Spend,0
+79,Social Media,13,21,27,7,5,36,Medium Spend,0
+80,Social Media,58,10,28,3,17,139,Medium Spend,1
+81,Search Ads,20,22,8,12,12,25,Medium Spend,0
+82,Email,72,0,2,6,2,24,Very High Spend,1
+83,Search Ads,61,45,24,14,9,158,Very High Spend,1
+84,Search Ads,39,36,1,14,13,131,Medium Spend,0
+85,Email,1,20,11,10,5,72,Very High Spend,0
+86,Email,3,25,9,9,2,114,High Spend,0
+87,Email,77,45,8,2,15,120,High Spend,0
+88,Email,62,35,14,5,6,147,Very High Spend,0
+89,Social Media,63,22,7,13,19,124,Very High Spend,0
+90,Mobile,25,0,24,9,13,83,High Spend,0
+91,Mobile,56,39,4,12,8,120,Low Spend,1
+92,Email,33,14,10,9,14,96,High Spend,1
+93,Mobile,38,20,26,11,2,18,High Spend,0
+94,Mobile,6,46,1,13,1,159,Very High Spend,0
+95,Email,58,8,23,8,1,129,High Spend,0
+96,Mobile,44,8,27,0,2,172,Very High Spend,0
+97,Search Ads,45,9,14,4,17,62,Very High Spend,1
+98,Web,32,25,5,3,13,32,Medium Spend,1
+99,Web,45,40,7,7,19,30,High Spend,1
+100,Email,61,34,26,10,17,117,Low Spend,1
+101,Social Media,47,24,4,11,9,195,Medium Spend,0
+102,Email,21,25,15,0,1,70,Very High Spend,1
+103,Social Media,80,10,25,8,0,157,Very High Spend,0
+104,Web,85,37,17,5,3,135,Low Spend,1
+105,Email,75,1,5,3,13,48,Very High Spend,0
+106,Search Ads,36,6,4,11,0,101,High Spend,1
+107,Mobile,19,17,27,8,13,46,Medium Spend,1
+108,Social Media,20,26,15,10,15,10,Very High Spend,0
+109,Mobile,57,33,12,4,13,171,Very High Spend,0
+110,Mobile,18,26,27,14,19,184,Low Spend,1
+111,Email,47,16,4,4,2,27,High Spend,0
+112,Mobile,49,42,12,11,2,93,Very High Spend,0
+113,Search Ads,14,43,16,4,8,127,Low Spend,0
+114,Mobile,15,23,17,0,5,182,Very High Spend,0
+115,Email,31,24,7,0,12,175,Low Spend,1
+116,Search Ads,1,6,12,7,1,151,Low Spend,0
+117,Web,54,5,29,11,7,55,High Spend,0
+118,Mobile,3,23,28,7,1,15,Very High Spend,0
+119,Email,16,32,18,11,3,16,High Spend,0
+120,Web,87,48,25,14,14,78,Low Spend,0
+121,Web,57,28,2,14,3,12,Medium Spend,0
+122,Social Media,75,42,23,5,12,156,Very High Spend,0
+123,Search Ads,12,21,7,11,11,45,Medium Spend,0
+124,Mobile,74,25,1,10,12,168,Very High Spend,1
+125,Email,16,27,7,12,13,89,High Spend,0
+126,Social Media,72,49,26,3,19,76,High Spend,0
+127,Search Ads,76,20,12,1,17,59,High Spend,0
+128,Social Media,24,48,12,13,5,141,High Spend,0
+129,Search Ads,28,6,0,1,10,51,High Spend,0
+130,Search Ads,8,16,5,8,1,147,Medium Spend,0
+131,Mobile,36,19,23,14,18,180,High Spend,1
+132,Search Ads,8,40,18,4,18,108,Low Spend,0
+133,Social Media,58,48,15,3,4,46,Low Spend,0
+134,Search Ads,60,19,7,9,18,64,Medium Spend,1
+135,Mobile,50,21,27,12,1,16,Very High Spend,0
+136,Mobile,28,27,0,0,9,134,Low Spend,0
+137,Social Media,41,39,26,6,1,11,Very High Spend,0
+138,Web,64,48,26,2,10,84,Medium Spend,0
+139,Web,27,6,15,5,17,135,Very High Spend,1
+140,Search Ads,63,0,8,4,14,113,Very High Spend,1
+141,Email,17,31,12,4,8,7,Very High Spend,1
+142,Search Ads,73,12,10,10,18,31,Very High Spend,0
+143,Social Media,33,29,12,4,8,118,Medium Spend,0
+144,Social Media,84,22,24,0,2,111,Low Spend,0
+145,Social Media,77,18,20,0,8,44,High Spend,0
+146,Social Media,29,31,9,2,13,165,Very High Spend,0
+147,Social Media,13,29,3,13,18,133,Low Spend,1
+148,Mobile,46,28,26,11,6,12,Low Spend,0
+149,Web,35,48,5,9,15,105,Medium Spend,0
+150,Social Media,6,44,27,3,15,164,Low Spend,0
+151,Email,82,28,6,4,0,128,Medium Spend,0
+152,Email,69,29,4,1,3,180,Very High Spend,0
+153,Email,47,15,10,7,3,111,Very High Spend,1
+154,Email,25,39,12,10,6,105,High Spend,0
+155,Mobile,66,18,25,10,7,8,High Spend,1
+156,Email,10,17,24,13,16,114,High Spend,0
+157,Social Media,56,0,18,1,4,23,Low Spend,1
+158,Search Ads,30,13,22,8,6,36,Very High Spend,1
+159,Email,5,46,9,1,19,141,Medium Spend,0
+160,Mobile,33,49,9,12,19,16,High Spend,0
+161,Mobile,65,1,10,8,3,143,Medium Spend,1
+162,Email,18,27,20,6,5,50,Medium Spend,0
+163,Search Ads,49,48,29,14,6,123,High Spend,1
+164,Email,11,49,6,7,17,20,Very High Spend,0
+165,Mobile,85,29,17,14,4,133,High Spend,0
+166,Web,26,37,3,10,19,67,Medium Spend,1
+167,Social Media,63,3,1,1,2,113,High Spend,1
+168,Mobile,89,0,13,6,6,123,Medium Spend,0
+169,Email,86,7,12,11,13,25,Medium Spend,1
+170,Social Media,59,28,28,5,6,162,High Spend,0
+171,Email,27,38,11,3,4,17,Low Spend,0
+172,Email,49,2,6,6,4,166,High Spend,0
+173,Web,77,31,1,13,1,8,Low Spend,0
+174,Social Media,33,9,12,12,5,160,Medium Spend,1
+175,Social Media,1,9,13,3,14,106,Medium Spend,0
+176,Web,21,18,26,1,9,63,Low Spend,0
+177,Mobile,55,45,16,9,6,132,Medium Spend,0
+178,Email,6,33,8,11,4,31,Low Spend,0
+179,Search Ads,81,32,16,6,0,73,Low Spend,0
+180,Email,69,22,7,7,12,29,Medium Spend,1
+181,Email,5,27,1,1,17,135,Very High Spend,0
+182,Mobile,3,31,27,4,12,101,Low Spend,1
+183,Email,53,49,23,0,17,29,High Spend,1
+184,Web,23,6,12,6,4,152,High Spend,0
+185,Web,53,28,2,7,12,166,Medium Spend,1
+186,Social Media,37,7,15,12,3,158,Very High Spend,1
+187,Search Ads,74,0,5,5,16,130,Medium Spend,0
+188,Email,74,2,18,4,2,137,Very High Spend,0
+189,Email,83,23,29,14,16,193,Low Spend,0
+190,Mobile,17,22,6,5,10,13,Low Spend,0
+191,Web,85,7,9,14,19,120,Low Spend,1
+192,Search Ads,78,46,8,1,3,182,Low Spend,0
+193,Social Media,73,36,1,0,1,138,High Spend,1
+194,Web,1,2,27,6,19,64,High Spend,0
+195,Social Media,51,32,27,6,15,176,Medium Spend,0
+196,Mobile,45,27,14,9,17,125,Very High Spend,1
+197,Mobile,77,46,29,10,7,143,Low Spend,0
+198,Email,4,7,4,9,2,198,Low Spend,0
+199,Search Ads,62,33,28,13,8,179,Very High Spend,0
+200,Social Media,65,34,21,1,19,112,Very High Spend,0
+201,Web,32,31,3,1,5,112,Medium Spend,0
+202,Mobile,34,23,19,0,9,135,Very High Spend,0
+203,Email,72,13,3,9,9,80,Low Spend,0
+204,Email,39,31,17,7,12,34,Low Spend,1
+205,Social Media,26,45,3,14,16,25,Low Spend,0
+206,Mobile,34,42,26,7,8,160,Low Spend,0
+207,Search Ads,54,15,16,0,16,194,Low Spend,0
+208,Mobile,3,3,11,11,8,165,Medium Spend,1
+209,Social Media,50,36,21,10,8,167,Low Spend,0
+210,Social Media,12,20,16,7,0,184,Medium Spend,0
+211,Mobile,65,13,9,8,1,38,Low Spend,0
+212,Social Media,54,30,21,13,15,45,High Spend,0
+213,Mobile,5,47,0,3,0,55,High Spend,1
+214,Web,57,17,21,0,9,179,High Spend,1
+215,Mobile,17,6,25,0,17,86,High Spend,0
+216,Mobile,47,9,23,2,7,62,Medium Spend,0
+217,Social Media,23,6,26,14,10,79,Medium Spend,0
+218,Social Media,79,32,17,13,1,189,Very High Spend,1
+219,Email,85,22,17,4,7,27,Low Spend,1
+220,Email,14,20,13,4,7,180,High Spend,0
+221,Web,66,18,14,8,16,132,Medium Spend,1
+222,Email,75,47,28,9,14,154,Low Spend,1
+223,Mobile,51,18,11,13,16,21,Low Spend,0
+224,Social Media,38,35,3,11,12,73,Medium Spend,0
+225,Email,64,28,26,1,18,112,High Spend,0
+226,Email,38,17,2,1,4,143,Very High Spend,1
+227,Web,50,1,19,5,11,98,Low Spend,1
+228,Web,82,0,28,14,0,19,Very High Spend,1
+229,Mobile,30,46,11,8,4,95,High Spend,1
+230,Social Media,79,4,6,0,7,167,High Spend,0
+231,Web,51,19,28,8,12,37,Very High Spend,1
+232,Email,63,10,10,8,7,129,High Spend,1
+233,Social Media,52,41,0,12,10,20,Low Spend,0
+234,Social Media,38,1,5,8,0,166,Very High Spend,0
+235,Email,88,2,14,4,12,70,High Spend,1
+236,Web,79,22,14,12,18,172,Very High Spend,0
+237,Email,30,11,18,14,2,160,Low Spend,1
+238,Social Media,51,19,10,8,16,51,High Spend,0
+239,Search Ads,81,4,25,10,4,171,Low Spend,0
+240,Search Ads,5,36,22,3,19,152,High Spend,1
+241,Mobile,29,37,25,1,7,128,Medium Spend,0
+242,Email,4,29,1,12,13,5,High Spend,0
+243,Email,10,8,13,5,3,91,Very High Spend,0
+244,Mobile,56,33,1,13,10,132,High Spend,1
+245,Mobile,17,43,28,3,19,195,Low Spend,0
+246,Mobile,74,34,3,5,14,71,Low Spend,1
+247,Social Media,17,21,16,2,18,8,High Spend,0
+248,Email,84,43,2,5,6,190,Very High Spend,1
+249,Social Media,88,23,12,1,18,157,Medium Spend,1
+250,Mobile,69,16,8,1,18,51,Very High Spend,0
+251,Email,34,9,6,12,10,42,Medium Spend,0
+252,Social Media,6,29,14,8,4,147,Low Spend,0
+253,Social Media,53,45,22,6,4,195,Very High Spend,0
+254,Mobile,66,22,28,2,7,25,Medium Spend,0
+255,Email,77,31,28,12,9,61,High Spend,0
+256,Mobile,43,16,10,10,5,121,Low Spend,0
+257,Email,75,49,19,0,14,185,High Spend,0
+258,Search Ads,23,16,1,7,15,50,Low Spend,0
+259,Web,55,13,14,13,16,146,Very High Spend,0
+260,Web,80,8,13,5,7,149,Very High Spend,1
+261,Web,75,39,19,6,7,43,Low Spend,0
+262,Mobile,16,1,21,8,8,141,Low Spend,0
+263,Search Ads,8,44,10,4,1,103,Low Spend,0
+264,Email,4,24,26,14,14,81,Very High Spend,1
+265,Social Media,4,38,2,0,17,119,Medium Spend,1
+266,Email,56,8,16,11,2,138,High Spend,1
+267,Social Media,25,21,29,9,16,155,High Spend,1
+268,Email,67,42,11,6,3,191,Very High Spend,0
+269,Search Ads,67,45,23,14,3,95,High Spend,1
+270,Social Media,27,3,27,4,13,102,Low Spend,1
+271,Mobile,32,25,28,2,8,124,Medium Spend,0
+272,Email,50,28,20,11,8,50,High Spend,1
+273,Email,61,44,14,12,17,42,Medium Spend,0
+274,Social Media,51,33,15,8,9,146,Low Spend,0
+275,Mobile,19,22,4,0,3,104,High Spend,0
+276,Mobile,21,36,26,0,11,76,Very High Spend,0
+277,Search Ads,5,10,19,0,7,194,Medium Spend,1
+278,Mobile,82,5,5,2,1,39,Low Spend,0
+279,Mobile,42,17,18,11,12,151,Medium Spend,0
+280,Mobile,61,20,24,5,15,34,High Spend,0
+281,Web,22,41,4,9,1,82,High Spend,1
+282,Search Ads,21,35,2,10,10,88,Very High Spend,0
+283,Email,70,40,26,2,9,117,Low Spend,0
+284,Social Media,1,37,0,7,14,29,Low Spend,1
+285,Email,5,33,25,13,16,172,Very High Spend,1
+286,Search Ads,12,16,27,13,7,92,Very High Spend,0
+287,Social Media,46,36,5,9,17,18,Low Spend,1
+288,Search Ads,34,24,14,1,8,158,Medium Spend,1
+289,Mobile,49,37,1,13,7,106,Medium Spend,1
+290,Social Media,78,11,28,8,13,154,Very High Spend,0
+291,Mobile,45,22,2,2,17,180,Medium Spend,0
+292,Email,27,41,16,4,19,87,Low Spend,0
+293,Email,73,21,24,9,19,114,High Spend,0
+294,Social Media,26,20,23,7,11,183,High Spend,0
+295,Social Media,47,26,11,1,18,135,Medium Spend,0
+296,Search Ads,86,30,17,5,13,174,Very High Spend,0
+297,Search Ads,56,5,14,11,16,23,Very High Spend,0
+298,Mobile,63,26,11,4,2,32,Very High Spend,0
+299,Social Media,48,39,15,12,6,177,Very High Spend,1
+300,Email,61,33,26,9,16,75,Very High Spend,0
+301,Search Ads,81,11,7,8,11,67,Medium Spend,0
+302,Search Ads,26,44,27,11,8,77,High Spend,1
+303,Email,36,6,13,4,14,128,High Spend,0
+304,Search Ads,1,9,24,1,17,123,Medium Spend,1
+305,Mobile,8,44,16,4,12,125,Very High Spend,1
+306,Social Media,52,16,28,14,7,23,Medium Spend,0
+307,Email,79,25,20,11,13,179,High Spend,1
+308,Social Media,47,20,7,3,7,146,Low Spend,0
+309,Search Ads,56,27,14,14,13,124,Medium Spend,0
+310,Search Ads,86,45,26,10,6,170,Very High Spend,0
+311,Email,14,1,13,6,11,185,High Spend,0
+312,Mobile,28,42,17,5,10,65,High Spend,1
+313,Web,87,0,19,13,10,168,High Spend,0
+314,Email,78,35,6,1,12,172,High Spend,0
+315,Web,88,25,2,11,17,34,Very High Spend,0
+316,Web,2,28,28,10,1,13,Low Spend,0
+317,Mobile,26,20,11,10,14,68,High Spend,0
+318,Web,14,10,20,12,19,165,Medium Spend,0
+319,Web,59,39,23,4,17,124,Low Spend,1
+320,Mobile,56,10,27,6,14,56,High Spend,0
+321,Web,7,35,25,10,18,93,Low Spend,0
+322,Web,3,48,2,6,11,146,Medium Spend,0
+323,Web,23,38,19,14,12,57,High Spend,0
+324,Email,18,39,13,4,10,191,Medium Spend,1
+325,Email,38,34,14,11,4,82,Very High Spend,0
+326,Email,15,33,24,14,0,45,High Spend,0
+327,Mobile,64,46,29,8,2,72,High Spend,0
+328,Search Ads,89,23,13,3,18,12,High Spend,1
+329,Web,28,21,6,10,6,6,High Spend,0
+330,Web,74,4,16,2,11,109,Very High Spend,0
+331,Mobile,39,32,29,14,14,129,High Spend,1
+332,Web,57,35,11,3,4,114,Low Spend,0
+333,Email,17,46,19,4,14,90,High Spend,1
+334,Search Ads,86,19,3,12,7,173,Very High Spend,1
+335,Social Media,44,18,8,5,9,124,High Spend,0
+336,Web,25,34,5,2,15,131,Low Spend,0
+337,Email,17,42,15,1,7,187,Very High Spend,0
+338,Social Media,13,16,24,13,0,20,Very High Spend,0
+339,Search Ads,84,44,27,12,11,66,Low Spend,1
+340,Social Media,25,42,21,3,4,117,Low Spend,0
+341,Email,68,33,21,4,2,180,Low Spend,0
+342,Social Media,10,8,20,3,0,162,Low Spend,1
+343,Mobile,67,25,20,13,3,16,Low Spend,0
+344,Social Media,18,1,1,10,7,39,Very High Spend,0
+345,Web,86,8,23,12,2,15,Very High Spend,0
+346,Web,34,8,7,14,9,68,High Spend,0
+347,Mobile,8,39,10,11,1,54,High Spend,1
+348,Email,40,16,12,2,10,153,Medium Spend,0
+349,Web,83,0,16,7,9,73,High Spend,0
+350,Search Ads,42,24,7,9,13,52,High Spend,0
+351,Web,41,42,20,3,6,24,Low Spend,0
+352,Web,6,39,17,13,1,105,Low Spend,0
+353,Email,52,41,29,1,8,199,High Spend,0
+354,Social Media,26,24,17,1,15,176,Medium Spend,0
+355,Web,64,38,13,0,12,165,Low Spend,1
+356,Mobile,59,34,14,12,8,193,High Spend,0
+357,Social Media,56,2,5,3,19,141,High Spend,0
+358,Search Ads,59,49,10,9,3,72,Very High Spend,0
+359,Email,70,36,12,8,9,39,Medium Spend,1
+360,Search Ads,33,43,24,13,11,69,Very High Spend,1
+361,Social Media,53,43,0,10,16,12,Medium Spend,0
+362,Social Media,22,29,27,6,13,49,Low Spend,1
+363,Social Media,21,37,5,14,13,91,Medium Spend,0
+364,Search Ads,70,33,8,11,1,179,High Spend,0
+365,Social Media,70,11,7,9,19,172,High Spend,0
+366,Search Ads,4,18,10,6,10,80,Medium Spend,0
+367,Social Media,75,36,21,12,15,186,Medium Spend,1
+368,Mobile,62,43,18,14,18,80,Medium Spend,0
+369,Social Media,62,48,23,6,5,178,Very High Spend,0
+370,Search Ads,24,16,8,14,18,51,Medium Spend,1
+371,Web,55,9,16,7,4,19,Low Spend,0
+372,Social Media,9,48,11,0,3,109,Very High Spend,0
+373,Web,3,46,24,9,14,151,Very High Spend,0
+374,Mobile,31,11,13,12,3,30,Medium Spend,0
+375,Email,40,15,14,9,19,56,Low Spend,0
+376,Mobile,36,23,15,7,9,97,Very High Spend,0
+377,Social Media,24,18,21,3,2,154,High Spend,0
+378,Web,6,7,21,3,4,25,Very High Spend,0
+379,Web,66,30,27,3,5,55,Medium Spend,1
+380,Search Ads,84,20,19,5,7,42,Low Spend,0
+381,Web,75,16,0,6,6,24,Medium Spend,0
+382,Search Ads,4,22,9,5,9,161,High Spend,0
+383,Email,79,36,7,0,5,183,High Spend,0
+384,Social Media,6,15,17,11,13,136,High Spend,0
+385,Search Ads,51,5,27,7,3,59,Medium Spend,0
+386,Email,62,7,0,12,12,96,Very High Spend,0
+387,Web,57,24,1,9,19,32,Medium Spend,1
+388,Web,66,17,0,14,16,8,Low Spend,0
+389,Email,79,24,0,10,6,154,Very High Spend,1
+390,Web,75,11,8,12,3,80,High Spend,0
+391,Email,8,14,12,6,13,177,Medium Spend,1
+392,Search Ads,26,25,29,5,2,71,High Spend,0
+393,Search Ads,51,40,0,5,4,90,High Spend,1
+394,Email,45,44,12,4,15,198,Low Spend,0
+395,Search Ads,44,25,19,5,19,166,Very High Spend,0
+396,Search Ads,5,46,25,11,3,95,Low Spend,0
+397,Search Ads,70,31,21,8,1,187,Low Spend,1
+398,Mobile,26,9,6,9,17,109,Low Spend,0
+399,Social Media,68,15,1,8,18,5,High Spend,0
+400,Web,19,6,5,14,18,76,Low Spend,0
+401,Mobile,84,16,6,9,16,91,Low Spend,0
+402,Search Ads,20,22,25,7,13,170,Very High Spend,0
+403,Email,12,25,13,9,18,10,Very High Spend,0
+404,Search Ads,47,20,25,8,12,157,Low Spend,1
+405,Social Media,1,21,17,12,11,149,Very High Spend,1
+406,Search Ads,14,6,14,9,5,65,Very High Spend,1
+407,Email,64,13,1,7,3,16,Low Spend,0
+408,Social Media,38,14,9,7,18,10,High Spend,1
+409,Search Ads,37,6,22,0,15,31,Low Spend,1
+410,Social Media,11,8,11,9,12,140,Very High Spend,0
+411,Web,77,47,16,10,3,128,High Spend,0
+412,Web,3,7,7,4,16,110,Medium Spend,0
+413,Search Ads,33,49,10,3,0,197,High Spend,1
+414,Social Media,6,22,28,1,17,189,Very High Spend,0
+415,Email,50,28,2,7,19,97,High Spend,0
+416,Search Ads,10,17,26,2,16,113,Low Spend,0
+417,Web,5,30,5,3,14,103,Medium Spend,1
+418,Web,23,29,8,11,10,172,Medium Spend,1
+419,Search Ads,10,38,5,6,12,146,Medium Spend,1
+420,Social Media,44,34,8,9,0,39,Very High Spend,0
+421,Web,2,17,6,8,16,180,Very High Spend,0
+422,Social Media,13,41,8,1,5,88,Medium Spend,0
+423,Web,40,38,17,2,3,60,High Spend,0
+424,Web,2,16,11,3,19,181,Medium Spend,0
+425,Mobile,84,13,7,9,15,145,High Spend,0
+426,Web,65,30,7,0,14,193,High Spend,0
+427,Email,63,23,17,6,14,53,Very High Spend,0
+428,Search Ads,73,34,27,1,5,50,High Spend,1
+429,Search Ads,17,43,29,4,14,117,Medium Spend,0
+430,Social Media,9,44,19,14,13,194,Very High Spend,1
+431,Web,75,33,29,0,10,140,Low Spend,0
+432,Email,15,2,14,2,6,47,Low Spend,0
+433,Social Media,24,36,26,11,8,152,Very High Spend,0
+434,Mobile,38,42,6,1,15,128,Medium Spend,0
+435,Social Media,35,39,10,0,4,101,Low Spend,0
+436,Social Media,49,25,19,6,19,94,Low Spend,0
+437,Web,69,22,15,4,9,43,High Spend,0
+438,Mobile,62,43,3,0,17,89,High Spend,0
+439,Social Media,60,38,5,5,2,181,Medium Spend,0
+440,Email,50,14,25,4,12,196,Very High Spend,1
+441,Email,78,48,21,14,10,66,Medium Spend,1
+442,Search Ads,75,3,25,2,16,110,Very High Spend,1
+443,Mobile,9,28,2,11,12,111,Low Spend,0
+444,Mobile,34,21,8,6,5,58,High Spend,1
+445,Search Ads,76,24,27,10,16,130,Medium Spend,1
+446,Social Media,35,12,9,9,12,13,Medium Spend,0
+447,Mobile,1,17,13,8,18,92,Very High Spend,1
+448,Email,40,32,10,13,18,41,Very High Spend,0
+449,Email,64,15,17,12,9,53,Medium Spend,1
+450,Web,22,44,21,12,2,45,Very High Spend,1
+451,Mobile,60,41,11,8,13,21,Medium Spend,0
+452,Social Media,64,43,22,13,18,92,Medium Spend,0
+453,Search Ads,72,1,11,8,4,25,Medium Spend,1
+454,Search Ads,11,34,12,1,4,55,Low Spend,0
+455,Social Media,14,41,24,2,19,63,Very High Spend,0
+456,Web,60,33,12,6,16,171,High Spend,1
+457,Search Ads,30,29,18,4,9,187,High Spend,0
+458,Mobile,35,12,25,1,4,45,Very High Spend,0
+459,Web,85,12,18,2,3,43,Medium Spend,0
+460,Mobile,37,17,22,9,5,145,High Spend,0
+461,Email,5,31,13,5,3,196,High Spend,0
+462,Web,83,31,3,12,6,15,Very High Spend,0
+463,Search Ads,78,34,12,6,6,151,High Spend,0
+464,Web,26,38,7,8,17,143,Medium Spend,0
+465,Web,62,45,28,0,2,81,Very High Spend,1
+466,Web,4,28,22,10,0,131,Medium Spend,0
+467,Web,89,48,20,6,3,50,High Spend,0
+468,Mobile,42,28,22,7,5,49,High Spend,0
+469,Email,89,43,18,11,8,5,Medium Spend,0
+470,Social Media,18,15,11,13,13,172,Low Spend,0
+471,Web,40,43,17,2,11,112,High Spend,0
+472,Search Ads,72,46,5,3,19,23,Low Spend,1
+473,Web,39,9,17,9,3,80,High Spend,0
+474,Search Ads,14,29,18,5,11,76,Low Spend,0
+475,Mobile,32,24,21,9,9,193,Low Spend,0
+476,Search Ads,51,38,4,6,6,113,Low Spend,0
+477,Social Media,38,19,23,12,2,16,Medium Spend,0
+478,Email,23,4,8,13,13,193,Low Spend,0
+479,Search Ads,63,0,26,3,9,165,Low Spend,0
+480,Search Ads,15,29,2,7,15,49,Low Spend,1
+481,Email,25,48,27,4,15,94,High Spend,0
+482,Social Media,17,2,9,0,9,107,Low Spend,0
+483,Web,66,44,18,3,12,12,High Spend,0
+484,Search Ads,78,13,2,2,5,157,Low Spend,0
+485,Email,53,29,28,8,11,95,Low Spend,0
+486,Mobile,51,49,28,7,8,178,Medium Spend,0
+487,Email,39,3,21,0,12,91,High Spend,0
+488,Mobile,51,17,14,10,3,162,Low Spend,0
+489,Social Media,70,36,0,5,10,179,High Spend,0
+490,Web,6,24,6,8,19,181,High Spend,0
+491,Email,67,47,11,6,17,179,Very High Spend,0
+492,Search Ads,7,0,16,3,10,88,Medium Spend,0
+493,Social Media,51,45,29,12,3,86,Medium Spend,0
+494,Email,72,14,20,0,17,150,Medium Spend,1
+495,Search Ads,42,8,25,11,0,198,Very High Spend,0
+496,Email,64,14,28,1,6,72,Very High Spend,1
+497,Mobile,15,48,23,11,5,165,Medium Spend,0
+498,Email,29,23,19,4,14,131,Very High Spend,0
+499,Email,33,3,4,11,17,168,Very High Spend,0
+500,Email,27,11,3,10,10,86,Very High Spend,0
